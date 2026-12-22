@@ -45,7 +45,7 @@ one somewhere else, and travel between them.
 - **Steam achievements** keep working with SMLoader 1.3.0 or newer. With an
   older SMLoader the game stops counting them while the mod is installed,
   because a new part changes its data files.
-- **Co-op hasn't been tested yet.** Reports are welcome.
+- **Co-op worked in a first two-player test on 1.0.7, not yet tried on 1.1.** Reports are welcome.
 - The mod doesn't change any game files: the merged data is kept in
   `SMLoader\SMWaystones\content\` and rebuilt on every start.
 - After a game update the mod may switch itself off until it's updated (see
