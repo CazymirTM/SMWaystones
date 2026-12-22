@@ -6,7 +6,7 @@ Craftable teleport waystones for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). Put one down, put another
 one somewhere else, and travel between them.
 
-> Requires **SMLoader 1.1.0+** · Scrap Mechanic **1.0.7a** (Steam, Windows x64) ·
+> Requires **SMLoader 1.1.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival only · **every player in the world needs it**
 
 ## How it works
